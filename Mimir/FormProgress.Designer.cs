@@ -1,6 +1,6 @@
 ﻿namespace Mimir
 {
-    partial class progressBar
+    partial class FormProgress
     {
         /// <summary>
         /// Required designer variable.
@@ -28,69 +28,68 @@
         /// </summary>
         private void InitializeComponent()
         {
-            progressBar1 = new ProgressBar();
-            llblETA = new Label();
-            lblStatus = new Label();
-            btnCancel = new Button();
-            SuspendLayout();
+            this.progressBar = new System.Windows.Forms.ProgressBar();
+            this.lblETA = new System.Windows.Forms.Label();
+            this.lblStatus = new System.Windows.Forms.Label();
+            this.btnCancel = new System.Windows.Forms.Button();
+            this.SuspendLayout();
             // 
             // progressBar1
             // 
-            progressBar1.Location = new Point(112, 124);
-            progressBar1.Name = "progressBar1";
-            progressBar1.Size = new Size(570, 67);
-            progressBar1.TabIndex = 0;
+            this.progressBar.Location = new System.Drawing.Point(112, 124);
+            this.progressBar.Name = "progressBar1";
+            this.progressBar.Size = new System.Drawing.Size(570, 67);
+            this.progressBar.TabIndex = 0;
             // 
-            // llblETA
+            // lblETA
             // 
-            llblETA.AutoSize = true;
-            llblETA.Location = new Point(135, 106);
-            llblETA.Name = "llblETA";
-            llblETA.Size = new Size(69, 15);
-            llblETA.TabIndex = 1;
-            llblETA.Text = "ETA: --:--:--";
-            llblETA.Click += llblETA_Click;
+            this.lblETA.AutoSize = true;
+            this.lblETA.Location = new System.Drawing.Point(135, 106);
+            this.lblETA.Name = "lblETA";
+            this.lblETA.Size = new System.Drawing.Size(69, 15);
+            this.lblETA.TabIndex = 1;
+            this.lblETA.Text = "ETA: --:--:--";
             // 
             // lblStatus
             // 
-            lblStatus.AutoSize = true;
-            lblStatus.Location = new Point(112, 91);
-            lblStatus.Name = "lblStatus";
-            lblStatus.Size = new Size(57, 15);
-            lblStatus.TabIndex = 2;
-            lblStatus.Text = "Waiting...";
-            lblStatus.Click += lblStatus_Click;
+            this.lblStatus.AutoSize = true;
+            this.lblStatus.Location = new System.Drawing.Point(112, 91);
+            this.lblStatus.Name = "lblStatus";
+            this.lblStatus.Size = new System.Drawing.Size(57, 15);
+            this.lblStatus.TabIndex = 2;
+            this.lblStatus.Text = "Waiting...";
             // 
             // btnCancel
             // 
-            btnCancel.BackColor = Color.Firebrick;
-            btnCancel.Location = new Point(677, 273);
-            btnCancel.Name = "btnCancel";
-            btnCancel.Size = new Size(75, 23);
-            btnCancel.TabIndex = 3;
-            btnCancel.Text = "Cancel";
-            btnCancel.UseVisualStyleBackColor = false;
+            this.btnCancel.BackColor = System.Drawing.Color.Firebrick;
+            this.btnCancel.Location = new System.Drawing.Point(677, 273);
+            this.btnCancel.Name = "btnCancel";
+            this.btnCancel.Size = new System.Drawing.Size(75, 23);
+            this.btnCancel.TabIndex = 3;
+            this.btnCancel.Text = "Cancel";
+            this.btnCancel.UseVisualStyleBackColor = false;
+            this.btnCancel.Click += new System.EventHandler(this.btnCancel_Click);
             // 
-            // progressBar
+            // FormProgress
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
-            AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 324);
-            Controls.Add(btnCancel);
-            Controls.Add(lblStatus);
-            Controls.Add(llblETA);
-            Controls.Add(progressBar1);
-            Name = "progressBar";
-            Text = "Progress Bar";
-            ResumeLayout(false);
-            PerformLayout();
+            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.ClientSize = new System.Drawing.Size(800, 324);
+            this.Controls.Add(this.btnCancel);
+            this.Controls.Add(this.lblStatus);
+            this.Controls.Add(this.lblETA);
+            this.Controls.Add(this.progressBar);
+            this.Name = "FormProgress";
+            this.Text = "Progress Bar";
+            this.ResumeLayout(false);
+            this.PerformLayout();
         }
 
         #endregion
 
-        private ProgressBar progressBar1;
-        private Label llblETA;
-        private Label lblStatus;
-        private Button btnCancel;
+        private System.Windows.Forms.ProgressBar progressBar;
+        private System.Windows.Forms.Label lblETA;
+        private System.Windows.Forms.Label lblStatus;
+        private System.Windows.Forms.Button btnCancel;
     }
 }
