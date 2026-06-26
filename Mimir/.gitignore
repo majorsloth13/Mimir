@@ -1,0 +1,8 @@
+.vs/
+.localpilot/
+bin/
+obj/
+*.user
+*.slnx
+# Optional, only if you decide to delete binaries from the repo:
+binaries/
